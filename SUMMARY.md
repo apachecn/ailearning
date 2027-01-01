@@ -206,7 +206,7 @@
     +   [第14章_SVD简化数据](docs/ml/14.md)
     +   [第15章_大数据与MapReduce](docs/ml/15.md)
     +   [第16章_推荐系统](docs/ml/16.md)
-    +   [为何录制教学版视频](docs/why-to-record-study-ml-video.md)
+    +   [为何录制教学版视频](docs/misc/why-to-record-study-ml-video.md)
     +   [2017-04-08_第一期的总结](docs/report/2017-04-08.md)
 +   [PyTorch](docs/pytorch/README.md)
     +   [PyTorch 简介](docs/pytorch/01.md)
